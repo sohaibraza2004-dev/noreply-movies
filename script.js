@@ -35,7 +35,13 @@ const movies = [
         year: "1999",
         img: "https://via.placeholder.com/300x400/1a0000/ff0000?text=Fight+Club",
         trailer: "https://www.youtube.com/embed/qtRKdVHc-cE"
-    }
+    },
+    {
+    title: "Special 26",
+    year: "2013",
+    img: "https://via.placeholder.com/300x400/1a0000/ff0000?text=Special+26",
+    trailer: "https://www.youtube.com/embed/QI7nGLrHu4g"
+}
 ];
 
 const movieGrid = document.getElementById('movieGrid');
