@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+}
+
+/* Header */
+header {
+    background: #1a0000;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #ff0000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff0000;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff0000;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #1a0000, #0a0a0a);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #ff0000;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+#searchBar {
+    padding: 15px 25px;
+    width: 60%;
+    max-width: 500px;
+    border: 2px solid #ff0000;
+    border-radius: 30px;
+    background: #111;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+#searchBar:focus {
+    border-color: #ff4444;
+}
+
+/* Movie Grid */
+.movie-section {
+    padding: 40px 50px;
+}
+
+.movie-section h2 {
+    color: #ff0000;
+    font-size: 32px;
+    margin-bottom: 30px;
+    border-left: 5px solid #ff0000;
+    padding-left: 15px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    background: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 1px solid #333;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    border-color: #ff0000;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    padding: 12px 15px 5px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.movie-card p {
+    padding: 0 15px 15px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 800px;
+    position: relative;
+    border: 2px solid #ff0000;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #fff;
+    font-size: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    color: #ff0000;
+    transform: rotate(90deg);
+}
+
+#trailerFrame {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+    #searchBar {
+        width: 90%;
+    }
+    .movie-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    .popup-content {
+        width: 95%;
+    }
+    #trailerFrame {
+        height: 250px;
+    }
+}
